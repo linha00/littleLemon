@@ -15,7 +15,7 @@ const HeroSection = () => {
 
       {/* Text Content */}
       <Box className="z-1 w-3/4 sm:w-1/3 flex flex-col items-center sm:items-start gap-3 sm:gap-1">
-        <Typography variant="h3" fontWeight="bold" color="#F4CE14">
+        <Typography variant="h4" fontWeight="bold" color="#F4CE14">
           Little Lemon
         </Typography>
         <Typography variant="h5" gutterBottom>
