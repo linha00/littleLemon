@@ -1,69 +1,18 @@
-# React + TypeScript + Vite
+# Little Lemon Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+navLogo: `https://restaurant-landing.pages.dev/`
+background: chatgpt
+dish: `https://www.pexels.com/photo/salad-on-a-plate-2097090/`
 
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+title: "Grilled Salmon",
+"https://www.shutterstock.com/image-photo/fried-salmon-steak-cooked-green-600nw-2489026949.jpg",
+title: "Caesar Salad",
+"https://www.shutterstock.com/image-photo/caesar-salad-delicious-chicken-crackers-600nw-2506911213.jpg",
+title: "Spaghetti Carbonara",
+"https://www.shutterstock.com/image-photo/spaghetti-alla-carbonara-sauce-classic-600nw-2570098411.jpg",
+title: "Margherita Pizza",
+"https://www.shutterstock.com/shutterstock/videos/3582241457/thumb/1.jpg?ip=x480",
+title: "Tiramisu",
+"https://www.shutterstock.com/shutterstock/videos/3781968831/thumb/1.jpg?ip=x480",
+title: "Panna Cotta",
+"https://www.shutterstock.com/shutterstock/videos/3835349691/thumb/1.jpg?ip=x480",
